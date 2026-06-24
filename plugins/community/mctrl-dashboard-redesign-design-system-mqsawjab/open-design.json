@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "mctrl-dashboard-redesign-design-system-mqsawjab",
+  "title": "MCTRL Dashboard Redesign — Design System",
+  "version": "0.1.0",
+  "description": "Pastel-glass redesign of the MCTRL crypto-mining hub (`MCTRL/hub/static-vue/src` in the mounted folder). When building a new page, read the relevant Vue component(s) for structure/data, then style with the standard below",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}
