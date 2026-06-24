@@ -1,0 +1,19 @@
+{
+  "candidateId": "f941bc36-c478-43ad-83ca-6a2c1a541b6b",
+  "projectId": "407cd833-be83-490f-b4a9-b79aa716e796",
+  "runId": "42c79ca6-2e8c-4c15-aaae-fb89508d3939",
+  "conversationId": "3374c3c4-0c5a-45a8-8580-fd51bed9737a",
+  "provenance": {
+    "summary": "Detected from mqsaf1s4-Agents.md after a successful run.",
+    "detectedAt": 1782318522362
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "mqsaf1s4-Agents.md",
+      "label": "mqsaf1s4-Agents.md",
+      "size": 2801,
+      "copied": true
+    }
+  ]
+}
